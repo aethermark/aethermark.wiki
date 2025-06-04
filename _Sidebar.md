@@ -1,9 +1,9 @@
 # 📚 Aethermark Wiki
 
 ## 🧭 Overview
-- [What is Aethermark?](#1-overview)
-- [Why Aethermark?](#1-overview)
-- [Design Philosophy](#4-design-philosophy)
+- [What is Aethermark?](Overview#what-is-aethermark)
+- [Why Aethermark?](Overview#why-aethermark)
+- [Design Philosophy](Overview#why-aethermark)
 
 ## 🚀 Getting Started
 - [Installation](#2-getting-started)
