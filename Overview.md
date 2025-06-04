@@ -1,5 +1,3 @@
-# 1. Overview
-
 ## What is Aethermark?
 
 Aethermark is a modern Markdown system designed to restore clarity and consistency to plain-text writing. Built with a focus on simplicity and structure, it offers a clean, minimal syntax that remains true to Markdown’s original intent — while expanding its utility for real-world content creation.
